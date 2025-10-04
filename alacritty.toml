@@ -1,0 +1,73 @@
+[colors.primary]
+foreground = "#E1E1E6"
+background = "#191622"
+dim_foreground = "#483C67"
+bright_foreground = "#FFFFFF"
+
+[colors.cursor]
+text = "#191622"
+cursor = "#E1E1E6"
+
+[colors.vi_mode_cursor]
+text = "#191622"
+cursor = "#988BC7"
+
+[colors.search.matches]
+foreground = "#E1E1E6"
+background = "#41414D"
+
+[colors.search.focused_match]
+foreground = "#191622"
+background = "#E7DE79"
+
+[colors.hints.start]
+foreground = "#E1E1E6"
+background = "#41414D"
+
+[colors.hints.end]
+foreground = "#FFFFFF"
+background = "#41414D"
+
+[colors.line_indicator]
+foreground = "None"
+background = "None"
+
+[colors.footer_bar]
+foreground = "#E1E1E6"
+background = "#0F0D15" # Um tom um pouco mais escuro que o background principal para contraste
+
+[colors.selection]
+text = "#FFFFFF"
+background = "#41414D"
+
+[colors.normal]
+black   = "#191622"
+red     = "#E96379"
+green   = "#67E480"
+yellow  = "#E7DE79"
+blue    = "#988BC7"
+magenta = "#FF79C6"
+cyan    = "#78D1E1"
+white   = "#E1E1E6"
+
+[colors.bright]
+black   = "#483C67"
+red     = "#E96379"
+green   = "#67E480"
+yellow  = "#E7DE79"
+blue    = "#988BC7"
+magenta = "#FF79C6"
+cyan    = "#78D1E1"
+white   = "#FFFFFF"
+
+[colors.dim]
+# As cores "dim" não são definidas no tema Omni oficial, 
+# então criei uma versão um pouco mais escura das cores normais.
+black   = "#14111C"
+red     = "#B34D5E"
+green   = "#50A662"
+yellow  = "#B0A95D"
+blue    = "#756CA1"
+magenta = "#C75D9A"
+cyan    = "#5DA4B0"
+white   = "#A9A9AD"
